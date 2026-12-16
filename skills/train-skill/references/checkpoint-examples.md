@@ -5,7 +5,8 @@ These examples use fictional identifiers and relative evidence paths. Real recor
 ## Current checkpoint example
 
 ```yaml
-scope: export filtering; contract: contract.md
+scope: export filtering
+contract: contract.md
 candidate:
   commit: 1111111111111111111111111111111111111111
   tree: clean
@@ -14,10 +15,10 @@ candidate:
   generation: task-export/g2
   runtime_role: restricted-app
   helper_revision: helper-r4
-  method_revision: 2026-11-25a
+  method_revision: 2026-12-16a
   overlay_revision: project-r2
-owners: {execution: coordinator-task, repair: builder-task, acceptance: closer-task}
-configuration: {actual_model_effort: "recorded in contract.md", drift: none}
+owners: {strategy: proposing-chat, execution: coordinator-task, repair: builder-task, acceptance: closer-task}
+configuration: {actual_model_effort_speed_and_reasons: "recorded in contract.md", drift: none}
 proof: {early_sign_in: evidence/auth.json, readiness: evidence/db.json}
 evidence: {cursor: 42, links: [evidence/review.json]}
 access: valid through Closer review; owner builder-task
@@ -26,8 +27,8 @@ release_slot: unclaimed
 watcher: {run: example-ci-42, candidate: '1111111111111111111111111111111111111111', owner: builder-task}
 handoff:
   step: Closer D2 verdict to Builder repair
-  result_ready_at: '2026-11-25T10:00:00Z'
-  next_step_dispatched_at: '2026-11-25T10:00:08Z'
+  result_ready_at: '2026-12-16T10:00:00Z'
+  next_step_dispatched_at: '2026-12-16T10:00:08Z'
 destination_live_at: not_applicable
 next: Builder repairs D2 and verifies existing-state/reload cases
 history: history.md

@@ -7,7 +7,7 @@ Use the following shape, omitting irrelevant detail but retaining unknowns for u
 ```json
 {
   "schema": "train-closure/1",
-  "method_revision": "2026-11-25a",
+  "method_revision": "2026-12-16a",
   "train": "owning-project train identifier",
   "as_of": "actual UTC closeout timestamp",
   "outcome": "PASS | VETO | BLOCKED",
@@ -32,11 +32,22 @@ Use the following shape, omitting irrelevant detail but retaining unknowns for u
   "known_escaped_defects": "unknown",
   "incorrect_acceptance_claims": "unknown",
   "tooling_effort_seconds": "unknown",
+  "first_review_verdict": "unknown",
+  "usage_by_assignment": [
+    {"role": "role", "task": "task reference", "interval": "start/end", "model": "unknown", "effort": "unknown", "speed": "unknown",
+     "fresh_input": "unknown", "cached_input": "unknown", "output": "unknown", "reasoning_output": "unknown"}
+  ],
   "attributable_usage_and_cost": "unknown",
   "measurement_sources_and_limits": [],
   "follow_up_receipts": []
 }
 ```
+
+## Usage through acceptance
+
+Use available task receipts or counter deltas over non-overlapping assignment intervals, including strategy, failed attempts, temporary settings, review and repairs. Record the first independent verdict separately from the final outcome. Separate post-acceptance delivery usage where attributable. For reused chats exclude earlier work. Count each response once. Never add delegated usage twice or sum cumulative snapshots. For inclusive input subtract cached input to obtain fresh input. Reasoning is a subset of inclusive output and must not be added again. Keep unknown breakdowns unknown.
+
+Compare total attributable usage per independently accepted delivery across similar work, retaining failed attempts and reporting incomplete runs separately. Check elapsed time, first-pass acceptance, interventions, retries and escaped defects alongside usage. Distinguish measured charges, estimates and subscription allowances. Use the existing receipt, without extra polling or another gate.
 
 ## Three timestamps for delivery and handoffs
 

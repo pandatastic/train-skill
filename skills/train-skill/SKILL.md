@@ -7,7 +7,7 @@ metadata:
 
 # Train Skill
 
-Shared method revision: 2026-11-25a (package 1.4.0). The operating loop is **build -> independent review -> repair confirmed defects -> verify affected checks -> deliver**. The Coordinator runs the loop; the user does not operate the train.
+Shared method revision: 2026-12-16a (package 1.5.0). The operating loop is **build -> independent review -> repair confirmed defects -> verify affected checks -> deliver**. The Coordinator runs the loop; the user does not operate the train.
 
 ## Agree once
 
@@ -33,13 +33,15 @@ Small scripts, fixtures and integration helpers belong to implementation and rec
 
 Ask the user only for an essential business/product decision, genuinely new scope/authority/expenditure, a verified personal authentication/consent action, or a consequential unresolved risk or exhausted agreed effort boundary. Present the concrete decision and smallest practical alternative. Continue independent ready work while the affected step waits.
 
-## Use the fewest cars
+## Separate strategy from execution
 
-Normally use a Coordinator, Builder and independent Closer. Strategy can stay with the Coordinator. The Builder owns implementation plus necessary authorized setup and delivery tooling. The Closer owns independent acceptance. Add a Promoter only for a real deployment ownership/separation need; otherwise assign promotion to an existing execution car while retaining independent acceptance.
+For a new train, keep the proposing chat as Strategist. Before proposing assignments, read [model routing](references/car-model-routing.md) and show the exact model, effort and a short reason for every role. A standalone task needs no train.
 
-Per project, designate one execution Coordinator for routine dispatch and repairs. The Closer owns acceptance; a separate Strategist owns unresolved design/scope decisions. External supervisors receive decisions and exceptions, plus explicitly authorized deployment/completion reports, without parallel coordination or duplicate reviews.
+After authorized start, normally use three separate execution chats — one orchestration-only Coordinator, one Builder and one independent Closer. Reuse suitable existing tasks. Give the Coordinator the approved contract and Strategist ID. The Strategist then stays passive, available for consequential decisions, without a second monitoring loop. The Builder owns implementation plus necessary authorized setup and delivery tooling. The Closer owns independent acceptance. Add a Promoter only for a real deployment ownership/separation need; otherwise assign promotion to an existing execution car while retaining independent acceptance.
 
-Follow [model routing](references/car-model-routing.md). Record and verify exact task IDs, model/effort, environment and ownership at creation; preserve active configurations unless authorized to change them. Reuse suitable existing cars and worktrees. A model escalation does not imply another car.
+The Coordinator alone dispatches work and repairs. Route unresolved design or scope decisions to the Strategist and obtain user authority for scope changes. When reporting is authorized, send the Strategist only deployment notices, blockers needing a decision and one final result. Keep routine progress in the execution chat.
+
+Record and verify each task ID, actual model and effort, environment and ownership at creation. Preserve approved active configurations and reuse suitable worktrees. A temporary model change does not add a car.
 
 ## Review what matters
 

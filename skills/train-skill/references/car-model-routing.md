@@ -1,43 +1,31 @@
 # Roles, models and reasoning
 
-Choose models available in the recipient's environment. This skill deliberately
-sets no provider-specific model IDs, prices, speed settings or reasoning labels.
+## Route a new train
 
-## Choose the smallest useful team
+Use the recipient's approved model table and available capabilities. Select the model for the judgment required, then select effort for the uncertainty of the assignment. The strongest model can use moderate effort. Reasoning levels are not comparable across models.
 
-| Role | Responsibility | Selection guidance |
+| Role | Starting assignment | When to spend more |
 |---|---|---|
-| Coordinator | Scope, dispatch, dependencies, candidate identity and gates | Strong planning and integration judgment; can also own strategy |
-| Builder | Implement a settled design and repair confirmed defects | Efficient coding model for settled work; stronger reasoning when diagnosis or design remains open |
-| Independent Closer | Review original requirements and prove acceptance | Capable reviewer with effort proportionate to permissions, migrations, concurrency and other material risks |
-| Promoter, when needed | Deliver the accepted candidate to the authorized destination | Reuse an existing execution car unless a real ownership or separation boundary requires another |
+| Strategist in the proposing chat | Strongest available reasoning model, high effort for design and acceptance criteria | Exceptional effort for conflicting requirements or competing architectures |
+| Coordinator | Economical general model, medium effort for dispatch, candidate identity and gates | High effort to reconcile conflicting dependencies or recover execution |
+| Builder | Efficient implementation model at its highest supported effort for settled work, general coding model at medium for ordinary engineering | High for difficult local diagnosis, strongest model at medium or high for unresolved cross-system behavior |
+| Independent Closer | Strongest reasoning model at medium for independent acceptance | High for integrity, permissions, migrations or concurrency, exceptional effort for conflicting evidence |
+| Promoter, only if separate ownership is necessary | Efficient model at its highest supported effort for an authorized mechanical runbook | General model at high for reconciliation or rollback, strongest model for bounded diagnosis |
+| Repair | Reuse the Builder and applicable evidence | Change the hypothesis or route a difficult diagnosis to an approved stronger configuration |
 
-A car is one user-visible Codex task. A subagent is a delegated worker inside a
-task. Honor the user's requested structure; never substitute one for the other.
-Create cars only after authorization to create them, and execute only after
-authorization to start. If separate tasks are unavailable, report that limitation
-before proceeding with a different structure. Do not present a self-review as
-independent acceptance.
+Keep each car in its own user-visible task. Never substitute a subagent for a car. If the approved structure is unavailable, report the limitation. A proposal creates nothing. Honor explicit user choices and the recipient's local configuration.
 
-## Record and verify the configuration
+## Resolve the manifest
 
-Keep exact model IDs, efforts and conditional assignments in one recipient-owned role table. Reference roles elsewhere and record the resolved assignment in each approved manifest.
+Show the exact model ID, supported effort, speed, environment, responsibility and one reason per role. Include the proposing chat. Name permitted alternatives, triggers, return point and overall limits. Keep the normal speed setting unless accelerated operation is explicitly authorized. Reserve exceptional modes, extended operation and delegation for explicit approval.
 
-The manifest records each task's exact model, supported reasoning effort,
-environment, owner and expected result. Also record permitted alternatives,
-escalation triggers and the overall effort boundary. Verify actual settings
-at creation rather than assuming the requested configuration took effect.
-Preserve active assignments unless a change is authorized.
+A settled design identifies behavior, existing patterns, decisions, edge cases, boundaries and acceptance evidence. Choose a stronger Builder immediately if uncertainty warrants it, regardless of code volume. A blocked dependency, queued CI run or missing access needs resolution, not more reasoning.
 
-Route by uncertainty and consequence, not code volume. A settled design states
-the intended behavior, relevant implementation, consequential decisions, scope
-and acceptance evidence. Important unresolved decisions can justify a stronger
-model from the beginning; a cheaper model need not fail first.
+Check the actual settings of the proposing chat and each execution task. A skill cannot change a running model by declaration. Record drift or unavailable readback and resolve consequential mismatches before dependent work. Never silently substitute a model or claim unverified settings.
 
-Do not silently substitute an unavailable model or increase expenditure beyond
-the agreed limits. Reasoning labels are not equivalent across models. Verify
-current availability and pricing when they matter to a decision. A model change
-does not expand scope or destination or reset accumulated effort and failures.
+## Escalate for a specific decision
+
+Within approved alternatives, state the unresolved question, preserve failed hypotheses and evidence, and use the stronger setting only through that decision. At the next supported handoff, restore and verify the approved baseline. If switching is unavailable, report the limitation and stay within authority. Preserve scope, destination, ownership, effort already spent and failure history.
 
 ## Preserve independent acceptance
 

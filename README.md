@@ -77,14 +77,18 @@ deploy, or change shared systems. Stop at the agreed local destination.
 When you request sessions, tasks or threads, each car is a separate user-visible
 task. Subagents require explicit authorization and do not replace requested cars.
 
-Shared method revision: **2026-11-25a**, released in **v1.4.0**.
+Shared method revision: **2026-12-16a**, released in **v1.5.0**.
 
 ## What the skill provides
 
 - A compact delivery contract: outcome, authority, destination, exclusions,
   acceptance evidence and an overall recovery boundary.
-- A Coordinator, Builder and independent Closer, with extra cars only when
-  there is a concrete need.
+- The proposing chat stays available for strategic decisions. A separate
+  Coordinator runs execution with a Builder and independent Closer.
+- Each proposed assignment shows its model, reasoning effort and rationale.
+  Escalations are temporary and return to the approved baseline.
+- One receipt tracks available usage per assignment, first review, repairs and
+  time to acceptance.
 - Consolidated review and repair, reuse of still-valid evidence, and proportionate
   checks against the actual candidate.
 - Guidance for reusing project verification helpers, isolated database environments
@@ -112,8 +116,9 @@ recurring monitoring requires authorization and a supported scheduler.
 
 Keep project-specific rules, accounts, endpoints and release permissions in the
 recipient's own private overlays, project instructions or delivery contract.
-Record overlay revisions separately. Preserve current model routing; this release
-does not change models, install telemetry instrumentation or migrate active trains. Installing the skill does not authorize execution, deployment or changes to external systems.
+Record overlay revisions separately. Apply [role guidance](skills/train-skill/references/car-model-routing.md)
+to new trains only. Existing trains retain their approved settings. The skill
+does not change the app's model settings or install telemetry instrumentation. Installing the skill does not authorize execution, deployment or changes to external systems.
 
 ## Package contents
 

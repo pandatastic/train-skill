@@ -19,17 +19,17 @@ Execution includes necessary implementation, setup, integration, ordinary repair
 
 ## Cars, only when needed
 
-| Task ID / role | Exact model / effort | Environment / candidate | Owned work and required result |
-|---|---|---|---|
-| | | | |
+| Task ID / role | Exact model / effort / speed | Why this assignment | Environment / candidate | Owned work and required result |
+|---|---|---|---|---|
+| | | | | |
 
-Use [model routing](car-model-routing.md). Verify actual configurations when creating tasks; preserve active assignments. A manifest alone creates/starts nothing. Separate Builder and independent Closer; add a Promoter only for a concrete ownership need.
+Use [model routing](car-model-routing.md). Include the proposing Strategist and separate Coordinator. Name each allowed alternative, trigger, ceiling and return point. Record actual configurations and any drift at kickoff and changes. Preserve active assignments. A manifest alone creates/starts nothing. Separate Builder and independent Closer; add a Promoter only for a concrete ownership need.
 
 ## Current checkpoint
 
 - Approved requirements/source references; exact commit and clean/dirty tree identity:
 - Environment profile/DB major, generation, runtime role, helper and skill revisions:
-- Active assignments:
+- Strategist ID and reporting boundary, execution owners, any temporary assignment and return point:
 - Passed checks and evidence links:
 - Reusable environment owner/identity and evidence cursor; persona lifetime through review, if applicable:
 - Consolidated unresolved defects and actual blockers:
