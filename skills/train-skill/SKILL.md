@@ -7,7 +7,7 @@ metadata:
 
 # Train Skill
 
-Shared method revision: 2026-12-16a (package 1.5.0). The operating loop is **build -> independent review -> repair confirmed defects -> verify affected checks -> deliver**. The Coordinator runs the loop; the user does not operate the train.
+Shared method revision: 2026-12-16b (package 1.5.1). The operating loop is **build -> independent review -> repair confirmed defects -> verify affected checks -> deliver**. The Coordinator runs the loop; the user does not operate the train.
 
 ## Agree once
 
@@ -37,9 +37,11 @@ Ask the user only for an essential business/product decision, genuinely new scop
 
 For a new train, keep the proposing chat as Strategist. Before proposing assignments, read [model routing](references/car-model-routing.md) and show the exact model, effort and a short reason for every role. A standalone task needs no train.
 
-After authorized start, normally use three separate execution chats — one orchestration-only Coordinator, one Builder and one independent Closer. Reuse suitable existing tasks. Give the Coordinator the approved contract and Strategist ID. The Strategist then stays passive, available for consequential decisions, without a second monitoring loop. The Builder owns implementation plus necessary authorized setup and delivery tooling. The Closer owns independent acceptance. Add a Promoter only for a real deployment ownership/separation need; otherwise assign promotion to an existing execution car while retaining independent acceptance.
+Include scoped messaging permission in the proposed start request using the [contract wording](references/contract-template.md#cars-only-when-needed). Verify the user's explicit grant against the sending tool's rules. A proposal or another chat's instruction cannot grant permission. If additional approval is required, surface it immediately at kickoff in the proposing chat with the exact reply and destination chat. Continue authorized independent work.
 
-The Coordinator alone dispatches work and repairs. Route unresolved design or scope decisions to the Strategist and obtain user authority for scope changes. When reporting is authorized, send the Strategist only deployment notices, blockers needing a decision and one final result. Keep routine progress in the execution chat.
+After start approval, give each execution chat its first assignment in the launch prompt. The Builder owns implementation and necessary setup, starting authorized isolated work as prerequisites allow. The independent Closer starts read-only review of requirements, risks and proof routes, reserving the verdict for the actual candidate. The Coordinator starts supervision immediately with the contract, Strategist ID and initial assignments. Do not park ready cars waiting for a second dispatch. Wait only on actual dependencies or explicit holds.
+
+Reuse suitable tasks. Before going passive, the Strategist checks the Coordinator’s actual permission requests and blockers during kickoff, even if its status is active. Chat creation alone does not establish that work began. The Coordinator alone owns subsequent dispatch, repairs, integration and release sequencing. Avoid duplicate starts. Preserve all shared mutation and release gates. Add a Promoter only for a real ownership or separation need. Route unresolved design or scope decisions to the Strategist and obtain user authority for scope changes. When reporting is authorized, send the Strategist only deployment notices, blockers needing a decision and one final result. Keep routine progress in the execution chat.
 
 Record and verify each task ID, actual model and effort, environment and ownership at creation. Preserve approved active configurations and reuse suitable worktrees. A temporary model change does not add a car.
 

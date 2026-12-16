@@ -70,6 +70,8 @@ After reviewing the plan, authorize execution with specific boundaries:
 
 ```text
 Create and start the proposed train with the models and limits in its manifest.
+I authorize the Strategist and designated cars to message one another within
+this train for assignments, status, handoffs, repairs, recovery and agreed reports.
 Complete the local implementation and independent acceptance. Do not push,
 deploy, or change shared systems. Stop at the agreed local destination.
 ```
@@ -77,14 +79,16 @@ deploy, or change shared systems. Stop at the agreed local destination.
 When you request sessions, tasks or threads, each car is a separate user-visible
 task. Subagents require explicit authorization and do not replace requested cars.
 
-Shared method revision: **2026-12-16a**, released in **v1.5.0**.
+Shared method revision: **2026-12-16b**, released in **v1.5.1**.
 
 ## What the skill provides
 
 - A compact delivery contract: outcome, authority, destination, exclusions,
   acceptance evidence and an overall recovery boundary.
 - The proposing chat stays available for strategic decisions. A separate
-  Coordinator runs execution with a Builder and independent Closer.
+  Coordinator supervises from kickoff. The Builder and independent Closer
+  begin authorized work from their initial prompts. If the host needs further
+  messaging approval, surface it immediately with the exact chat and reply.
 - Each proposed assignment shows its model, reasoning effort and rationale.
   Escalations are temporary and return to the approved baseline.
 - One receipt tracks available usage per assignment, first review, repairs and
