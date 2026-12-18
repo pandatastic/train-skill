@@ -15,7 +15,7 @@ candidate:
   generation: task-export/g2
   runtime_role: restricted-app
   helper_revision: helper-r4
-  method_revision: 2026-12-18a
+  method_revision: 2026-12-18b
   overlay_revision: project-r2
 owners: {strategy: proposing-chat, execution: coordinator-task, repair: builder-task, acceptance: closer-task}
 configuration: {actual_model_effort_speed_and_reasons: "recorded in contract.md", drift: none}

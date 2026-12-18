@@ -80,14 +80,16 @@ deploy, or change shared systems. Stop at the agreed local destination.
 When you request sessions, tasks or threads, each car is a separate user-visible
 task. Subagents require explicit authorization and do not replace requested cars.
 
-Shared method revision: **2026-12-18a**, released in **v1.5.2**.
+Shared method revision: **2026-12-18b**, released in **v1.5.3**.
 
 ## What the skill provides
 
 - A compact delivery contract: outcome, authority, destination, exclusions,
   acceptance evidence and an overall recovery boundary.
-- The proposing chat stays available for strategic decisions. A separate
-  Coordinator supervises from kickoff. The Builder and independent Closer
+- The Strategist in the proposing chat is your single point of contact for
+  questions, approvals, status and final results. Each decision request explains
+  what happened, what would change and the consequences of waiting.
+- A separate Coordinator supervises from kickoff. The Builder and independent Closer
   begin authorized work from their initial prompts. Builders report progress
   while continuing to the agreed handoff.
 - One authorized sender handles follow-ups. Reuse valid permission through

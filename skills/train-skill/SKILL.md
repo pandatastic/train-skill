@@ -7,7 +7,7 @@ metadata:
 
 # Train Skill
 
-Shared method revision: 2026-12-18a (package 1.5.2). The operating loop is **build -> independent review -> repair confirmed defects -> verify affected checks -> deliver**. The Coordinator runs the loop; the user does not operate the train.
+Shared method revision: 2026-12-18b (package 1.5.3). The operating loop is **build -> independent review -> repair confirmed defects -> verify affected checks -> deliver**. The Coordinator runs the loop; the user does not operate the train.
 
 ## Agree once
 
@@ -33,17 +33,17 @@ Automation is part of acceptance: routine approved delivery must not depend on t
 
 Small scripts, fixtures and integration helpers belong to implementation and receive proportionate review; do not turn each into a separate train, approval stage, or repair budget. A substantial new credential service, receipt framework, infrastructure subsystem or security model is a design expansion, not an automatic release prerequisite.
 
-Ask the user only for an essential business/product decision, genuinely new scope/authority/expenditure, a verified personal authentication/consent action, or a consequential unresolved risk or exhausted agreed effort boundary. Present the concrete decision and smallest practical alternative. Continue independent ready work while the affected step waits.
+Ask the user only for an essential business/product decision, genuinely new scope/authority/expenditure, a verified personal authentication/consent action, or a consequential unresolved risk or exhausted agreed effort boundary. On a train, only the Strategist asks the user. Include the [decision context](references/coverage-and-recovery.md#decisions-in-the-strategist-chat) in the first question, including any approval card. Continue independent ready work while the affected step waits.
 
 ## Separate strategy from execution
 
-For a new train, keep the proposing chat as Strategist. Before proposing assignments, read [model routing](references/car-model-routing.md) and show the exact model, effort and a short reason for every role. A standalone task needs no train.
+For a new train, keep the proposing chat as Strategist and sole user contact. In each launch prompt route questions and evidence from execution cars to the Coordinator, who resolves routine matters and escalates decisions to the Strategist. Before proposing assignments, read [model routing](references/car-model-routing.md) and show the exact model, effort and a short reason for every role. A standalone task needs no train.
 
 After start approval, give each new or reused car its complete assignment and stopping point. The Builder starts authorized isolated work immediately and continues through implementation, testing and a reviewable candidate. Report preliminary results while continuing. End at the agreed handoff, an explicit hold or a concrete blocker after other feasible work. The independent Closer starts read-only preparation immediately and reserves its verdict for the actual candidate.
 
-The Coordinator supervises from launch and owns sequencing, repairs and integration. Before going passive the Strategist checks for pending permission requests and confirms [who can send follow-ups](references/coverage-and-recovery.md#continuation). An active status or successful initial dispatch alone cannot establish this. Keep one authorized sender available through completion.
+The Coordinator supervises from launch and owns sequencing, repairs and integration. At kickoff the Strategist checks for pending permission requests, verifies how reports will reach the proposing chat and confirms [who can send follow-ups](references/coverage-and-recovery.md#continuation). An active status or successful initial dispatch alone cannot establish this. Keep one authorized sender available through completion.
 
-Reuse suitable tasks. Preserve shared mutation and release gates. Add a Promoter only for a real ownership boundary. Route consequential design or scope decisions to the Strategist and obtain user authority for scope changes. When reporting is authorized, send the Strategist only deployment notices, blockers requiring a decision and one final result.
+Reuse suitable tasks. Preserve shared mutation and release gates. Add a Promoter only for a real ownership boundary. Route consequential design or scope decisions to the Strategist and obtain user authority for scope changes. Route requested status, deployment notices, blockers needing a decision and one final result through the Strategist. Keep routine progress in execution records.
 
 Record and verify each task ID, actual model and effort, environment and ownership at creation. Preserve approved active configurations and reuse suitable worktrees. A temporary model change does not add a car.
 

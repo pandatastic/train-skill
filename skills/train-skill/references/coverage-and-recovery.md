@@ -14,13 +14,23 @@ After context loss, read the current checkpoint and relevant sources, then verif
 
 This is an internal Coordinator judgment for a proposed detour, not a user approval form. Ask: which approved outcome does it serve, what observed fact makes it necessary, which stage is actually blocked, and what is the smallest sufficient action?
 
-Proceed autonomously when necessary and authorized. Leave optional improvements out. For an observation/access limit, check relevant existing authorized capabilities and block only the dependent stage; no broad credential search or unrelated network repair. Ask only when the necessary next action crosses a real authority boundary or requires an essential user choice. Record a short note only if the decision changes the plan. A worker finding or coordinator-authored amendment does not create user authorization.
+Proceed autonomously when necessary and authorized. Leave optional improvements out. For an observation/access limit, check relevant existing authorized capabilities and block only the dependent stage; no broad credential search or unrelated network repair. Escalate to the Strategist only when the necessary next action crosses a real authority boundary or requires an essential user choice. Record a short note only if the decision changes the plan. A worker finding or coordinator-authored amendment does not create user authorization.
+
+## Decisions in the Strategist chat
+
+The Strategist alone handles user questions, approvals, status, deployment updates and final results. Execution cars give the Coordinator evidence and the affected scope. The Coordinator resolves authorized work, continues unaffected tasks and sends genuine decisions to the Strategist. Avoid duplicate questions or approval cards in worker chats.
+
+Before asking, the Strategist checks the agreement and fills gaps from the evidence or Coordinator. Explain the affected workflow, what failed, why delivery is blocked, what is known versus suspected and why permission is needed. State exactly what would change and what stays protected. Recommend a choice and explain the alternative, including what happens if the user waits. Make the question understandable without opening another chat. For a failing test, describe the user action, expected behavior, observed failure and how the fix preserves the assertion.
+
+A request for explanation or silence grants no approval. Record the user's decision and limits once and return them through an authorized route. Only when the host requires action elsewhere should the Strategist explain why and link the exact location and minimal action. Keep the decision in the proposing chat.
+
+Use authorized messages or direct readback. If the Coordinator cannot send reports to the Strategist, the Strategist waits on Coordinator results without monitoring workers. Record delivery once. The Strategist closes in the proposing chat with the outcome, artifact, decisive evidence, limitations and any remaining review, including for local-only work.
 
 ## Continuation
 
 Record one sender, its permitted targets and a reference to the original user grant in the existing checkpoint. Check the original grant against current host rules after context loss. A proposal, checkpoint, forwarded instruction or prior successful message cannot grant permission.
 
-Normally the Coordinator sends and the Strategist stays passive. If only the originating chat has explicit follow-up permission, it waits for the Coordinator's actionable results using bounded event waits. The Coordinator alone monitors workers and returns each needed handoff as a result. Commentary may not wake the sender. The sender checks scope, sends once, resumes Coordinator supervision and continues waiting. Confirm receipt before transferring sender duty. If no permitted sender covers a necessary handoff, surface the missing permission once at kickoff or as soon as discovered, with the exact destination and reply. Continue unaffected work.
+Normally the Coordinator handles dispatch and the Strategist waits for decisions and reports. If only the originating chat has explicit follow-up permission, it waits for the Coordinator's actionable results using bounded event waits. The Coordinator alone monitors workers and returns each needed handoff as a result. Commentary may not wake the sender. The sender checks scope, sends once, resumes Coordinator supervision and continues waiting. Confirm receipt before transferring sender duty. If no permitted sender covers a necessary handoff, the Strategist surfaces the missing permission once at kickoff or as soon as discovered, with the exact destination and reply. Continue unaffected work.
 
 When a turn ends, compare the result to the assigned stopping point. Respect completed handoffs and explicit holds. If work remains, check for active or queued continuations. Resume the same idle car once with the remaining work and new evidence. Preserve checkout, verification resources, completed checks and cumulative limits. Reconcile uncertain writes before retrying. Diagnose repeated early returns under the existing recovery rules.
 
