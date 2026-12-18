@@ -16,6 +16,14 @@ This is an internal Coordinator judgment for a proposed detour, not a user appro
 
 Proceed autonomously when necessary and authorized. Leave optional improvements out. For an observation/access limit, check relevant existing authorized capabilities and block only the dependent stage; no broad credential search or unrelated network repair. Ask only when the necessary next action crosses a real authority boundary or requires an essential user choice. Record a short note only if the decision changes the plan. A worker finding or coordinator-authored amendment does not create user authorization.
 
+## Continuation
+
+Record one sender, its permitted targets and a reference to the original user grant in the existing checkpoint. Check the original grant against current host rules after context loss. A proposal, checkpoint, forwarded instruction or prior successful message cannot grant permission.
+
+Normally the Coordinator sends and the Strategist stays passive. If only the originating chat has explicit follow-up permission, it waits for the Coordinator's actionable results using bounded event waits. The Coordinator alone monitors workers and returns each needed handoff as a result. Commentary may not wake the sender. The sender checks scope, sends once, resumes Coordinator supervision and continues waiting. Confirm receipt before transferring sender duty. If no permitted sender covers a necessary handoff, surface the missing permission once at kickoff or as soon as discovered, with the exact destination and reply. Continue unaffected work.
+
+When a turn ends, compare the result to the assigned stopping point. Respect completed handoffs and explicit holds. If work remains, check for active or queued continuations. Resume the same idle car once with the remaining work and new evidence. Preserve checkout, verification resources, completed checks and cumulative limits. Reconcile uncertain writes before retrying. Diagnose repeated early returns under the existing recovery rules.
+
 ## Active coordinator supervision
 
 While the Coordinator is active, use a supported bounded event wait for outstanding tasks, carrying forward their cursors. On completion or attention, verify the candidate, result and owner against the checkpoint and dispatch the next ready step immediately. On timeout, keep the cursor and continue supervision. Treat intermediate commentary as progress only. An event wait requires an active caller unless the host explicitly supports background wakeups.

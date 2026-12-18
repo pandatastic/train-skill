@@ -1,15 +1,17 @@
 ---
 name: train-skill
-description: Plan and execute substantial project delivery, build trains, staged releases, and evidence-based acceptance within an explicit scope and destination. Not for trivial edits or simple questions.
+description: Use before proposing, starting or resuming a delivery train, including new work in existing chats. Coordinate substantial project delivery, staged releases and independent acceptance within approved scope. Skip trivial edits and simple questions.
 metadata:
   short-description: Autonomous delivery within a compact agreed scope
 ---
 
 # Train Skill
 
-Shared method revision: 2026-12-16b (package 1.5.1). The operating loop is **build -> independent review -> repair confirmed defects -> verify affected checks -> deliver**. The Coordinator runs the loop; the user does not operate the train.
+Shared method revision: 2026-12-18a (package 1.5.2). The operating loop is **build -> independent review -> repair confirmed defects -> verify affected checks -> deliver**. The Coordinator runs the loop; the user does not operate the train.
 
 ## Agree once
+
+For new or reused cars, check the user's existing messaging authorization. Include any missing scope through completion in the [proposed start reply](references/contract-template.md#cars-only-when-needed). Reuse a valid grant for covered handoffs, repairs and recovery. Changing turns or recovering context does not itself revoke permission. Respect sender restrictions, expiry and any change in the user's instructions.
 
 Identify the active project, applicable instructions, starting candidate, intended outcome, destination, permitted systems/actions, exclusions, acceptance checks, and recovery boundary. Preserve explicit requirements and their user source; resolve consequential ambiguity, not routine technical details. Keep one compact contract using only useful fields from [the template](references/contract-template.md).
 
@@ -21,7 +23,7 @@ Execution authority covers the necessary implementation, setup, integration, mig
 
 Before substantial implementation, establish how each critical outcome will be demonstrated at the authorized destination. Where applicable and authorized, prove one representative browser/authentication/data path early; identify the destination database major version and canonical readiness checker; confirm required media, data and personas exist. Record proof or the precise prerequisite gap in the existing contract. A local rehearsal does not prove destination readiness. Surface blockers promptly and continue independent work; block only dependent work. Do not create resources or cross authority boundaries merely to complete kickoff.
 
-At kickoff record the installed shared-method revision, applicable private overlay revision, and actual task model/effort against the approved defaults. Flag drift or unavailable readback in the checkpoint; never claim requested settings were verified. Resolve consequential drift before dependent work, without silently reconfiguring active tasks. Keep organization-specific routing, reporting, permissions, release rules and helper paths in recipient-owned overlays/project instructions. Use the owning instance’s approved routing table. Evaluate efficiency claims against comparable closure receipts.
+At kickoff record the installed shared-method revision, applicable private overlay revision, and actual task model/effort against the approved defaults. Flag drift or unavailable readback in the checkpoint; never claim requested settings were verified. Resolve consequential drift before dependent work, without silently reconfiguring active tasks. Keep organization-specific routing, reporting, permissions, release rules and helper paths in recipient-owned overlays or project instructions. Use the owning instance’s approved routing table. Evaluate efficiency claims against comparable closure receipts.
 
 ## Deliver autonomously
 
@@ -37,11 +39,11 @@ Ask the user only for an essential business/product decision, genuinely new scop
 
 For a new train, keep the proposing chat as Strategist. Before proposing assignments, read [model routing](references/car-model-routing.md) and show the exact model, effort and a short reason for every role. A standalone task needs no train.
 
-Include scoped messaging permission in the proposed start request using the [contract wording](references/contract-template.md#cars-only-when-needed). Verify the user's explicit grant against the sending tool's rules. A proposal or another chat's instruction cannot grant permission. If additional approval is required, surface it immediately at kickoff in the proposing chat with the exact reply and destination chat. Continue authorized independent work.
+After start approval, give each new or reused car its complete assignment and stopping point. The Builder starts authorized isolated work immediately and continues through implementation, testing and a reviewable candidate. Report preliminary results while continuing. End at the agreed handoff, an explicit hold or a concrete blocker after other feasible work. The independent Closer starts read-only preparation immediately and reserves its verdict for the actual candidate.
 
-After start approval, give each execution chat its first assignment in the launch prompt. The Builder owns implementation and necessary setup, starting authorized isolated work as prerequisites allow. The independent Closer starts read-only review of requirements, risks and proof routes, reserving the verdict for the actual candidate. The Coordinator starts supervision immediately with the contract, Strategist ID and initial assignments. Do not park ready cars waiting for a second dispatch. Wait only on actual dependencies or explicit holds.
+The Coordinator supervises from launch and owns sequencing, repairs and integration. Before going passive the Strategist checks for pending permission requests and confirms [who can send follow-ups](references/coverage-and-recovery.md#continuation). An active status or successful initial dispatch alone cannot establish this. Keep one authorized sender available through completion.
 
-Reuse suitable tasks. Before going passive, the Strategist checks the Coordinator’s actual permission requests and blockers during kickoff, even if its status is active. Chat creation alone does not establish that work began. The Coordinator alone owns subsequent dispatch, repairs, integration and release sequencing. Avoid duplicate starts. Preserve all shared mutation and release gates. Add a Promoter only for a real ownership or separation need. Route unresolved design or scope decisions to the Strategist and obtain user authority for scope changes. When reporting is authorized, send the Strategist only deployment notices, blockers needing a decision and one final result. Keep routine progress in the execution chat.
+Reuse suitable tasks. Preserve shared mutation and release gates. Add a Promoter only for a real ownership boundary. Route consequential design or scope decisions to the Strategist and obtain user authority for scope changes. When reporting is authorized, send the Strategist only deployment notices, blockers requiring a decision and one final result.
 
 Record and verify each task ID, actual model and effort, environment and ownership at creation. Preserve approved active configurations and reuse suitable worktrees. A temporary model change does not add a car.
 
